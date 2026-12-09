@@ -11,6 +11,10 @@ Built as one project in two forms:
 
 **[▶ Play in your browser / Tarayıcıda oyna](https://bilgee777.github.io/mahalle-market/)**
 
+![Gameplay recording](docs/gameplay.gif)
+
+[Smoother video / Daha akıcı video (MP4)](docs/gameplay.mp4)
+
 ![Gameplay](docs/gameplay.png)
 
 ## Play it

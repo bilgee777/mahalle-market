@@ -1,0 +1,84 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="MarketHUD.uss" />
+    <ui:VisualElement name="screen" class="screen" picking-mode="Ignore">
+        <ui:VisualElement name="hud" class="panel hud">
+            <ui:Label text="Mahalle Market" class="title" />
+            <ui:VisualElement class="row">
+                <ui:Label text="Kasa" class="row-key" />
+                <ui:Label name="moneyValue" class="row-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Label text="Gün" class="row-key" />
+                <ui:Label name="dayValue" class="row-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Label text="İtibar" class="row-key" />
+                <ui:Label name="repValue" class="row-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Label text="Bugün ciro" class="row-key" />
+                <ui:Label name="salesValue" class="row-value" />
+            </ui:VisualElement>
+            <ui:VisualElement class="bar">
+                <ui:VisualElement name="timeFill" class="bar-fill" />
+            </ui:VisualElement>
+            <ui:VisualElement class="clock-row">
+                <ui:Label text="08:00" class="clock-edge" />
+                <ui:Label name="clockValue" class="clock-now" />
+                <ui:Label text="22:00" class="clock-edge" />
+            </ui:VisualElement>
+            <ui:Label text="DÜKKÂNDA" class="section-label" />
+            <ui:VisualElement name="chips" class="chips" />
+            <ui:Label text="MÜŞTERİ YORUMLARI" class="section-label" />
+            <ui:VisualElement name="feed" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="side" class="side" picking-mode="Ignore">
+            <ui:VisualElement class="speed">
+                <ui:Button name="pauseButton" text="II" class="button speed-button" />
+                <ui:Button name="speed1Button" text="1×" class="button speed-button" />
+                <ui:Button name="speed3Button" text="3×" class="button speed-button" />
+            </ui:VisualElement>
+            <ui:Button name="tillButton" class="button upgrade">
+                <ui:Label name="tillTitle" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label name="tillSub" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="shelfButton" class="button upgrade">
+                <ui:Label name="shelfTitle" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label name="shelfSub" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="staffButton" class="button upgrade">
+                <ui:Label name="staffTitle" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label name="staffSub" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="camButton" class="button upgrade">
+                <ui:Label name="camTitle" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label name="camSub" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="adButton" class="button upgrade">
+                <ui:Label name="adTitle" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label name="adSub" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="guideButton" class="button upgrade">
+                <ui:Label text="Müşteri rehberi" class="upgrade-title" picking-mode="Ignore" />
+                <ui:Label text="Kim ne zaman gelir, ne ister" class="upgrade-sub" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:VisualElement class="news">
+                <ui:Label text="MAHALLE HABERİ" class="news-label" />
+                <ui:Label name="newsText" class="news-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="dock" class="dock" picking-mode="Ignore" />
+
+        <ui:Label name="toast" class="toast hidden" picking-mode="Ignore" />
+        <ui:Label name="tooltip" class="tooltip hidden" picking-mode="Ignore" />
+
+        <ui:VisualElement name="overlay" class="overlay hidden">
+            <ui:VisualElement class="dialog">
+                <ui:VisualElement name="dialogBody" class="dialog-body" />
+                <ui:VisualElement name="dialogActions" class="dialog-actions" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="MarketHUD.uss" />
+    <ui:VisualElement name="card" class="card">
+        <ui:VisualElement name="stripe" class="card-stripe" />
+        <ui:VisualElement class="card-head">
+            <ui:Label name="productName" class="card-name" />
+            <ui:Label name="price" class="card-price" />
+        </ui:VisualElement>
+        <ui:Label name="meta" class="card-meta" />
+        <ui:VisualElement class="fill">
+            <ui:VisualElement name="fill" class="fill-bar" />
+        </ui:VisualElement>
+        <ui:VisualElement class="card-buttons">
+            <ui:Button name="minusButton" text="−1 TL" class="button mini-button" />
+            <ui:Button name="plusButton" text="+1 TL" class="button mini-button" />
+        </ui:VisualElement>
+        <ui:VisualElement class="card-buttons">
+            <ui:Button name="buyButton" class="button mini-button" />
+            <ui:Button name="restockButton" text="Rafa koy" class="button mini-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

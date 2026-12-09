@@ -1,0 +1,463 @@
+:root {
+    --panel: #f3efe4;
+    --panel-2: #e7e1d1;
+    --ink: #22201b;
+    --muted: #6f6a5c;
+    --accent: #e0a526;
+    --good: #2f8a4f;
+    --bad: #c0442e;
+    --line: rgba(34, 32, 27, 0.15);
+    color: #22201b;
+    font-size: 14px;
+}
+
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------- Kâğıt paneller */
+.panel {
+    background-color: var(--panel);
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.25);
+    padding: 12px 14px;
+}
+
+.hud {
+    position: absolute;
+    left: 16px;
+    top: 12px;
+    width: 250px;
+}
+
+.title {
+    font-size: 21px;
+    -unity-font-style: bold;
+    margin-bottom: 6px;
+}
+
+.row {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2px 0;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+}
+
+.row-key,
+.row-value {
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+}
+
+.row-value {
+    -unity-text-align: middle-right;
+}
+
+.row-value--bad {
+    color: var(--bad);
+}
+
+.row-value--good {
+    color: var(--good);
+}
+
+.row--total > .row-key,
+.row--total > .row-value {
+    -unity-font-style: bold;
+}
+
+.bar {
+    height: 6px;
+    margin-top: 8px;
+    border-radius: 3px;
+    background-color: rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: var(--accent);
+}
+
+.clock-row {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+
+.clock-edge,
+.clock-now {
+    font-size: 11px;
+    color: var(--muted);
+    padding: 0;
+}
+
+.clock-now {
+    -unity-font-style: bold;
+    color: var(--ink);
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--muted);
+    margin-top: 10px;
+    margin-bottom: 3px;
+    padding: 0;
+}
+
+.chips {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.chip {
+    font-size: 12px;
+    background-color: rgba(0, 0, 0, 0.06);
+    border-radius: 9px;
+    padding: 1px 8px 1px 5px;
+    margin: 0 4px 4px 0;
+}
+
+.chip--zero {
+    opacity: 0.4;
+}
+
+.feed-item {
+    font-size: 12px;
+    white-space: normal;
+    margin-bottom: 5px;
+    padding: 0;
+}
+
+.feed-empty {
+    font-size: 12px;
+    color: var(--muted);
+    padding: 0;
+}
+
+/* ---------- Sağ menü */
+.side {
+    position: absolute;
+    right: 16px;
+    top: 12px;
+    width: 220px;
+}
+
+.speed {
+    flex-direction: row;
+    margin-bottom: 6px;
+}
+
+.speed-button {
+    flex-grow: 1;
+    height: 32px;
+    margin: 0 2px;
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.button {
+    background-color: var(--panel);
+    color: var(--ink);
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.2);
+    transition-duration: 0.12s;
+}
+
+.button:hover {
+    background-color: #ffffff;
+}
+
+.button:active {
+    background-color: var(--accent);
+}
+
+.button.is-on {
+    background-color: var(--accent);
+}
+
+.upgrade {
+    padding: 6px 10px;
+    margin: 0 0 6px 0;
+    -unity-text-align: middle-left;
+}
+
+.upgrade-title {
+    font-size: 13px;
+    -unity-font-style: bold;
+    padding: 0;
+}
+
+.upgrade-sub {
+    font-size: 11px;
+    color: var(--muted);
+    padding: 0;
+}
+
+.news {
+    background-color: var(--ink);
+    border-radius: 4px;
+    padding: 8px 10px;
+}
+
+.news-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--accent);
+    padding: 0;
+}
+
+.news-text {
+    font-size: 12px;
+    color: var(--panel);
+    white-space: normal;
+    padding: 0;
+}
+
+/* ---------- Ürün kartları */
+.dock {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    flex-grow: 1;
+    flex-basis: 150px;
+    max-width: 210px;
+    margin: 3px;
+    padding: 0 8px 8px 8px;
+    background-color: var(--panel);
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.card--empty {
+    border-width: 2px;
+    border-color: var(--bad);
+}
+
+.card-stripe {
+    height: 5px;
+    margin: 0 -8px 6px -8px;
+}
+
+.card-head {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.card-name,
+.card-price {
+    font-size: 15px;
+    -unity-font-style: bold;
+    padding: 0;
+}
+
+.price-high {
+    color: var(--bad);
+}
+
+.price-low {
+    color: var(--good);
+}
+
+.card-meta {
+    font-size: 11px;
+    color: var(--muted);
+    white-space: normal;
+    padding: 0;
+    margin: 2px 0 4px 0;
+}
+
+.fill {
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(0, 0, 0, 0.08);
+    margin-bottom: 6px;
+    overflow: hidden;
+}
+
+.fill-bar {
+    height: 100%;
+}
+
+.card-buttons {
+    flex-direction: row;
+    margin-top: 3px;
+}
+
+.mini-button {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 26px;
+    margin: 0 2px;
+    font-size: 12px;
+    background-color: rgba(0, 0, 0, 0.06);
+    border-width: 0;
+}
+
+.mini-button:hover {
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+/* ---------- Bildirim ve ipucu */
+.toast {
+    position: absolute;
+    top: 14px;
+    align-self: center;
+    background-color: var(--ink);
+    color: var(--panel);
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    max-width: 60%;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+.tooltip {
+    position: absolute;
+    background-color: var(--ink);
+    color: var(--panel);
+    font-size: 13px;
+    padding: 5px 9px;
+    border-radius: 3px;
+}
+
+/* ---------- Diyaloglar */
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog {
+    width: 540px;
+    max-height: 92%;
+    background-color: var(--panel);
+    border-radius: 6px;
+    padding: 22px;
+}
+
+.dialog-body {
+    flex-shrink: 1;
+    overflow: hidden;
+}
+
+.dialog-title {
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+    padding: 0;
+    white-space: normal;
+}
+
+.dialog-text {
+    font-size: 15px;
+    white-space: normal;
+    margin: 4px 0;
+    padding: 0;
+}
+
+.dialog-hint {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: normal;
+    margin: 4px 0;
+    padding: 0;
+}
+
+.receipt {
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: rgba(0, 0, 0, 0.2);
+    padding: 6px 0;
+    margin: 8px 0;
+}
+
+.report-row {
+    flex-direction: row;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+    padding: 2px 0;
+}
+
+.report-cell {
+    flex-grow: 1;
+    flex-basis: 0;
+    font-size: 13px;
+    -unity-text-align: middle-right;
+    padding: 0;
+}
+
+.report-cell--name {
+    flex-grow: 2;
+    -unity-text-align: middle-left;
+}
+
+.report-row--head > .report-cell {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.guide-item {
+    margin: 5px 0;
+}
+
+.guide-name {
+    font-size: 15px;
+    -unity-font-style: bold;
+    padding: 0;
+}
+
+.guide-desc {
+    font-size: 13px;
+    color: var(--muted);
+    white-space: normal;
+    padding: 0;
+}
+
+.dialog-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
+
+.action-button {
+    height: 36px;
+    padding: 0 16px;
+    margin: 0 8px 0 0;
+    font-size: 14px;
+    -unity-font-style: bold;
+    background-color: var(--panel-2);
+}
+
+.action-button--primary {
+    background-color: var(--accent);
+}

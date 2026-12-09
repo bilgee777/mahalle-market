@@ -6,14 +6,16 @@ Built as one project in two forms:
 
 | | Where | Tech |
 |---|---|---|
-| **Browser version** (playable, single file) | [`web/index.html`](web/index.html) | Three.js, vanilla JS, no build step |
+| **Browser version** (playable, single file) | [`docs/index.html`](docs/index.html) | Three.js, vanilla JS, no build step |
 | **Unity port** (C# scripts + UI Toolkit) | [`unity/`](unity/) | Unity 2021.3+, code-built scene, UI Toolkit UI |
+
+**[▶ Play in your browser / Tarayıcıda oyna](https://bilgee777.github.io/mahalle-market/)**
 
 ![Gameplay](docs/gameplay.png)
 
 ## Play it
 
-Open `web/index.html` in a browser. It loads Three.js from a CDN, so it needs an internet connection. No install, no build.
+Use the link above, or open `docs/index.html` in a browser. It loads Three.js from a CDN, so it needs an internet connection. No install, no build.
 
 Controls: drag to orbit, scroll or pinch to zoom, click a shelf (or press `1`–`9`) to restock it, hover a customer to see what they want, `Space` to pause. Progress is saved in the browser.
 
@@ -55,7 +57,7 @@ The C# code was compiled against the Unity 2021.3 API, but it has not yet been r
 
 Proje iki biçimde duruyor:
 
-- **Tarayıcı sürümü:** [`web/index.html`](web/index.html). Tek dosya, Three.js ile, kurulum gerektirmez. Tarayıcıda açman yeterli (Three.js'i internetten yüklediği için bağlantı gerekir).
+- **Tarayıcı sürümü:** [Buradan oyna](https://bilgee777.github.io/mahalle-market/) ([`docs/index.html`](docs/index.html)). Tek dosya, Three.js ile, kurulum gerektirmez. Tarayıcıda açman yeterli (Three.js'i internetten yüklediği için bağlantı gerekir).
 - **Unity sürümü:** [`unity/`](unity/). C# script'leri ve UI Toolkit arayüzü. Kurulum adımları [`unity/README.md`](unity/README.md) dosyasında.
 
 **Oyunda neler var:** 9 ürün, 7 müşteri tipi (öğrenci, emekli, anne ve çocuk, beyaz yaka, usta, lokanta aşçısı, kapkaççı), sepete ürün koyan ve kasada okutan müşteriler, konuşma balonlarıyla yorumlar, günlük kira, mahalle olayları, yeni kasa/raf/görevli/güvenlik kamerası/reklam geliştirmeleri, gece-gündüz döngüsü ve müşteri tiplerine göre gün sonu raporu.
